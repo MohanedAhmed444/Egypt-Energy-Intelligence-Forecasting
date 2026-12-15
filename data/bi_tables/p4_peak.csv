@@ -1,0 +1,145 @@
+Month,Series,GW
+2022-07-01,Actual Monthly Peak (GW),21.978
+2022-08-01,Actual Monthly Peak (GW),19.001
+2022-09-01,Actual Monthly Peak (GW),18.517
+2022-10-01,Actual Monthly Peak (GW),18.4
+2022-11-01,Actual Monthly Peak (GW),18.426
+2022-12-01,Actual Monthly Peak (GW),18.25
+2023-01-01,Actual Monthly Peak (GW),18.698
+2023-02-01,Actual Monthly Peak (GW),18.691
+2023-03-01,Actual Monthly Peak (GW),18.618
+2023-04-01,Actual Monthly Peak (GW),19.382
+2023-05-01,Actual Monthly Peak (GW),22.547
+2023-06-01,Actual Monthly Peak (GW),23.649
+2023-07-01,Actual Monthly Peak (GW),23.025
+2023-08-01,Actual Monthly Peak (GW),19.899
+2023-09-01,Actual Monthly Peak (GW),19.386
+2023-10-01,Actual Monthly Peak (GW),19.268
+2023-11-01,Actual Monthly Peak (GW),19.294
+2023-12-01,Actual Monthly Peak (GW),19.107
+2024-01-01,Actual Monthly Peak (GW),19.579
+2024-02-01,Actual Monthly Peak (GW),19.568
+2024-03-01,Actual Monthly Peak (GW),19.493
+2024-04-01,Actual Monthly Peak (GW),20.294
+2024-05-01,Actual Monthly Peak (GW),23.625
+2024-06-01,Actual Monthly Peak (GW),24.783
+2024-07-01,Actual Monthly Peak (GW),24.348
+2024-08-01,Actual Monthly Peak (GW),21.054
+2024-09-01,Actual Monthly Peak (GW),20.508
+2024-10-01,Actual Monthly Peak (GW),20.38
+2024-11-01,Actual Monthly Peak (GW),20.406
+2024-12-01,Actual Monthly Peak (GW),20.206
+2025-01-01,Actual Monthly Peak (GW),20.71
+2025-02-01,Actual Monthly Peak (GW),20.696
+2025-03-01,Actual Monthly Peak (GW),20.616
+2025-04-01,Actual Monthly Peak (GW),21.463
+2025-05-01,Actual Monthly Peak (GW),24.985
+2025-06-01,Actual Monthly Peak (GW),26.204
+2025-07-01,AI Forecast Monthly Peak (GW),26.134
+2025-08-01,AI Forecast Monthly Peak (GW),22.604
+2025-09-01,AI Forecast Monthly Peak (GW),21.937
+2025-10-01,AI Forecast Monthly Peak (GW),21.88
+2025-11-01,AI Forecast Monthly Peak (GW),21.899
+2025-12-01,AI Forecast Monthly Peak (GW),21.719
+2026-01-01,AI Forecast Monthly Peak (GW),22.169
+2026-02-01,AI Forecast Monthly Peak (GW),22.202
+2026-03-01,AI Forecast Monthly Peak (GW),22.109
+2026-04-01,AI Forecast Monthly Peak (GW),23.046
+2026-05-01,AI Forecast Monthly Peak (GW),26.752
+2026-06-01,AI Forecast Monthly Peak (GW),28.118
+2026-07-01,AI Forecast Monthly Peak (GW),27.751
+2026-08-01,AI Forecast Monthly Peak (GW),24.034
+2026-09-01,AI Forecast Monthly Peak (GW),23.281
+2026-10-01,AI Forecast Monthly Peak (GW),23.229
+2026-11-01,AI Forecast Monthly Peak (GW),23.243
+2026-12-01,AI Forecast Monthly Peak (GW),22.92
+2027-01-01,AI Forecast Monthly Peak (GW),23.508
+2027-02-01,AI Forecast Monthly Peak (GW),23.548
+2027-03-01,AI Forecast Monthly Peak (GW),23.407
+2027-04-01,AI Forecast Monthly Peak (GW),24.435
+2027-05-01,AI Forecast Monthly Peak (GW),28.473
+2027-06-01,AI Forecast Monthly Peak (GW),29.832
+2027-07-01,AI Forecast Monthly Peak (GW),29.401
+2027-08-01,AI Forecast Monthly Peak (GW),25.405
+2027-09-01,AI Forecast Monthly Peak (GW),24.668
+2027-10-01,AI Forecast Monthly Peak (GW),24.635
+2027-11-01,AI Forecast Monthly Peak (GW),24.635
+2027-12-01,AI Forecast Monthly Peak (GW),24.273
+2028-01-01,AI Forecast Monthly Peak (GW),24.978
+2028-02-01,AI Forecast Monthly Peak (GW),24.926
+2028-03-01,AI Forecast Monthly Peak (GW),24.847
+2028-04-01,AI Forecast Monthly Peak (GW),25.883
+2028-05-01,AI Forecast Monthly Peak (GW),30.178
+2028-06-01,AI Forecast Monthly Peak (GW),31.659
+2022-07-01,Assumed Capacity (GW),29.35
+2022-08-01,Assumed Capacity (GW),29.35
+2022-09-01,Assumed Capacity (GW),29.35
+2022-10-01,Assumed Capacity (GW),29.35
+2022-11-01,Assumed Capacity (GW),29.35
+2022-12-01,Assumed Capacity (GW),29.35
+2023-01-01,Assumed Capacity (GW),29.35
+2023-02-01,Assumed Capacity (GW),29.35
+2023-03-01,Assumed Capacity (GW),29.35
+2023-04-01,Assumed Capacity (GW),29.35
+2023-05-01,Assumed Capacity (GW),29.35
+2023-06-01,Assumed Capacity (GW),29.35
+2023-07-01,Assumed Capacity (GW),29.35
+2023-08-01,Assumed Capacity (GW),29.35
+2023-09-01,Assumed Capacity (GW),29.35
+2023-10-01,Assumed Capacity (GW),29.35
+2023-11-01,Assumed Capacity (GW),29.35
+2023-12-01,Assumed Capacity (GW),29.35
+2024-01-01,Assumed Capacity (GW),29.35
+2024-02-01,Assumed Capacity (GW),29.35
+2024-03-01,Assumed Capacity (GW),29.35
+2024-04-01,Assumed Capacity (GW),29.35
+2024-05-01,Assumed Capacity (GW),29.35
+2024-06-01,Assumed Capacity (GW),29.35
+2024-07-01,Assumed Capacity (GW),29.35
+2024-08-01,Assumed Capacity (GW),29.35
+2024-09-01,Assumed Capacity (GW),29.35
+2024-10-01,Assumed Capacity (GW),29.35
+2024-11-01,Assumed Capacity (GW),29.35
+2024-12-01,Assumed Capacity (GW),29.35
+2025-01-01,Assumed Capacity (GW),29.35
+2025-02-01,Assumed Capacity (GW),29.35
+2025-03-01,Assumed Capacity (GW),29.35
+2025-04-01,Assumed Capacity (GW),29.35
+2025-05-01,Assumed Capacity (GW),29.35
+2025-06-01,Assumed Capacity (GW),29.35
+2025-07-01,Assumed Capacity (GW),29.35
+2025-08-01,Assumed Capacity (GW),29.35
+2025-09-01,Assumed Capacity (GW),29.35
+2025-10-01,Assumed Capacity (GW),29.35
+2025-11-01,Assumed Capacity (GW),29.35
+2025-12-01,Assumed Capacity (GW),29.35
+2026-01-01,Assumed Capacity (GW),29.35
+2026-02-01,Assumed Capacity (GW),29.35
+2026-03-01,Assumed Capacity (GW),29.35
+2026-04-01,Assumed Capacity (GW),29.35
+2026-05-01,Assumed Capacity (GW),29.35
+2026-06-01,Assumed Capacity (GW),29.35
+2026-07-01,Assumed Capacity (GW),29.35
+2026-08-01,Assumed Capacity (GW),29.35
+2026-09-01,Assumed Capacity (GW),29.35
+2026-10-01,Assumed Capacity (GW),29.35
+2026-11-01,Assumed Capacity (GW),29.35
+2026-12-01,Assumed Capacity (GW),29.35
+2027-01-01,Assumed Capacity (GW),29.35
+2027-02-01,Assumed Capacity (GW),29.35
+2027-03-01,Assumed Capacity (GW),29.35
+2027-04-01,Assumed Capacity (GW),29.35
+2027-05-01,Assumed Capacity (GW),29.35
+2027-06-01,Assumed Capacity (GW),29.35
+2027-07-01,Assumed Capacity (GW),29.35
+2027-08-01,Assumed Capacity (GW),29.35
+2027-09-01,Assumed Capacity (GW),29.35
+2027-10-01,Assumed Capacity (GW),29.35
+2027-11-01,Assumed Capacity (GW),29.35
+2027-12-01,Assumed Capacity (GW),29.35
+2028-01-01,Assumed Capacity (GW),29.35
+2028-02-01,Assumed Capacity (GW),29.35
+2028-03-01,Assumed Capacity (GW),29.35
+2028-04-01,Assumed Capacity (GW),29.35
+2028-05-01,Assumed Capacity (GW),29.35
+2028-06-01,Assumed Capacity (GW),29.35

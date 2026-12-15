@@ -1,0 +1,5 @@
+Model,MAPE %
+XGBoost Global Panel,2.582
+Random Forest Global Panel,3.148
+LightGBM Global Panel,3.545
+"Seasonal Naive (52w, per-Gov)",5.624

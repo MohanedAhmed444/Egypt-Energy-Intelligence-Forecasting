@@ -1,0 +1,5 @@
+Rank,Model,MAE_kWh,RMSE_kWh,MAPE_pct,R2,Validation_Period
+1,XGBoost Global Panel,12703,15158,2.582,0.99923,FY 2024/25
+2,Random Forest Global Panel,15540,19218,3.148,0.99876,FY 2024/25
+3,LightGBM Global Panel,18494,23909,3.545,0.99807,FY 2024/25
+4,"Seasonal Naive (52w, per-Gov)",36083,47254,5.624,0.99247,FY 2024/25

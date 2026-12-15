@@ -1,0 +1,7 @@
+Customer Type,Day Type,GWh per day
+Industrial,Weekend,82.0
+Industrial,Weekday,95.8
+Commercial,Weekend,35.6
+Commercial,Weekday,40.9
+Residential,Weekend,266.0
+Residential,Weekday,265.6

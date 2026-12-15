@@ -1,0 +1,163 @@
+Governorate,Rank,Metric,Metric Order,Value
+Cairo,1,Total (GWh),1,"70,295.9"
+Cairo,1,Share %,2,16.2%
+Cairo,1,Population,3,"10,200,000"
+Cairo,1,Summer Uplift %,4,+8.0%
+Cairo,1,YoY Growth %,5,+4.8%
+Cairo,1,Per Capita (kWh/yr),6,"2,297"
+Giza,2,Total (GWh),1,"43,468.2"
+Giza,2,Share %,2,10.0%
+Giza,2,Population,3,"9,300,000"
+Giza,2,Summer Uplift %,4,+8.3%
+Giza,2,YoY Growth %,5,+5.4%
+Giza,2,Per Capita (kWh/yr),6,"1,558"
+Beheira,3,Total (GWh),1,"25,040.0"
+Beheira,3,Share %,2,5.8%
+Beheira,3,Population,3,"6,900,000"
+Beheira,3,Summer Uplift %,4,+17.5%
+Beheira,3,YoY Growth %,5,+8.2%
+Beheira,3,Per Capita (kWh/yr),6,"1,210"
+Alexandria,4,Total (GWh),1,"24,163.5"
+Alexandria,4,Share %,2,5.6%
+Alexandria,4,Population,3,"5,600,000"
+Alexandria,4,Summer Uplift %,4,+9.2%
+Alexandria,4,YoY Growth %,5,+5.4%
+Alexandria,4,Per Capita (kWh/yr),6,"1,438"
+Qalyubia,5,Total (GWh),1,"23,053.6"
+Qalyubia,5,Share %,2,5.3%
+Qalyubia,5,Population,3,"6,000,000"
+Qalyubia,5,Summer Uplift %,4,+17.7%
+Qalyubia,5,YoY Growth %,5,+5.3%
+Qalyubia,5,Per Capita (kWh/yr),6,"1,281"
+Sharqia,6,Total (GWh),1,"21,629.9"
+Sharqia,6,Share %,2,5.0%
+Sharqia,6,Population,3,"7,800,000"
+Sharqia,6,Summer Uplift %,4,+15.5%
+Sharqia,6,YoY Growth %,5,+4.4%
+Sharqia,6,Per Capita (kWh/yr),6,924
+Dakahlia,7,Total (GWh),1,"16,755.8"
+Dakahlia,7,Share %,2,3.9%
+Dakahlia,7,Population,3,"7,000,000"
+Dakahlia,7,Summer Uplift %,4,+15.4%
+Dakahlia,7,YoY Growth %,5,+7.1%
+Dakahlia,7,Per Capita (kWh/yr),6,798
+Monufia,8,Total (GWh),1,"14,673.3"
+Monufia,8,Share %,2,3.4%
+Monufia,8,Population,3,"4,700,000"
+Monufia,8,Summer Uplift %,4,+18.1%
+Monufia,8,YoY Growth %,5,+6.8%
+Monufia,8,Per Capita (kWh/yr),6,"1,041"
+Gharbia,9,Total (GWh),1,"13,892.4"
+Gharbia,9,Share %,2,3.2%
+Gharbia,9,Population,3,"5,400,000"
+Gharbia,9,Summer Uplift %,4,+18.0%
+Gharbia,9,YoY Growth %,5,+6.4%
+Gharbia,9,Per Capita (kWh/yr),6,858
+Asyut,10,Total (GWh),1,"13,168.9"
+Asyut,10,Share %,2,3.0%
+Asyut,10,Population,3,"5,000,000"
+Asyut,10,Summer Uplift %,4,+24.0%
+Asyut,10,YoY Growth %,5,+5.1%
+Asyut,10,Per Capita (kWh/yr),6,878
+Suez,11,Total (GWh),1,"12,435.7"
+Suez,11,Share %,2,2.9%
+Suez,11,Population,3,"800,000"
+Suez,11,Summer Uplift %,4,+22.3%
+Suez,11,YoY Growth %,5,+4.4%
+Suez,11,Per Capita (kWh/yr),6,"5,182"
+Minya,12,Total (GWh),1,"12,402.2"
+Minya,12,Share %,2,2.9%
+Minya,12,Population,3,"6,200,000"
+Minya,12,Summer Uplift %,4,+24.8%
+Minya,12,YoY Growth %,5,+5.1%
+Minya,12,Per Capita (kWh/yr),6,667
+Ismailia,13,Total (GWh),1,"11,644.3"
+Ismailia,13,Share %,2,2.7%
+Ismailia,13,Population,3,"1,400,000"
+Ismailia,13,Summer Uplift %,4,+20.8%
+Ismailia,13,YoY Growth %,5,+4.4%
+Ismailia,13,Per Capita (kWh/yr),6,"2,772"
+Kafr El Sheikh,14,Total (GWh),1,"11,257.5"
+Kafr El Sheikh,14,Share %,2,2.6%
+Kafr El Sheikh,14,Population,3,"3,600,000"
+Kafr El Sheikh,14,Summer Uplift %,4,+20.0%
+Kafr El Sheikh,14,YoY Growth %,5,+7.1%
+Kafr El Sheikh,14,Per Capita (kWh/yr),6,"1,042"
+Fayoum,15,Total (GWh),1,"11,029.2"
+Fayoum,15,Share %,2,2.5%
+Fayoum,15,Population,3,"4,000,000"
+Fayoum,15,Summer Uplift %,4,+23.6%
+Fayoum,15,YoY Growth %,5,+5.1%
+Fayoum,15,Per Capita (kWh/yr),6,919
+Port Said,16,Total (GWh),1,"10,811.3"
+Port Said,16,Share %,2,2.5%
+Port Said,16,Population,3,"800,000"
+Port Said,16,Summer Uplift %,4,+20.5%
+Port Said,16,YoY Growth %,5,+4.4%
+Port Said,16,Per Capita (kWh/yr),6,"4,505"
+Sohag,17,Total (GWh),1,"10,807.8"
+Sohag,17,Share %,2,2.5%
+Sohag,17,Population,3,"5,600,000"
+Sohag,17,Summer Uplift %,4,+25.3%
+Sohag,17,YoY Growth %,5,+5.5%
+Sohag,17,Per Capita (kWh/yr),6,643
+Beni Suef,18,Total (GWh),1,"10,398.7"
+Beni Suef,18,Share %,2,2.4%
+Beni Suef,18,Population,3,"3,600,000"
+Beni Suef,18,Summer Uplift %,4,+25.5%
+Beni Suef,18,YoY Growth %,5,+5.1%
+Beni Suef,18,Per Capita (kWh/yr),6,963
+Damietta,19,Total (GWh),1,"9,931.4"
+Damietta,19,Share %,2,2.3%
+Damietta,19,Population,3,"1,600,000"
+Damietta,19,Summer Uplift %,4,+18.3%
+Damietta,19,YoY Growth %,5,+7.1%
+Damietta,19,Per Capita (kWh/yr),6,"2,069"
+Matrouh,20,Total (GWh),1,"9,730.5"
+Matrouh,20,Share %,2,2.2%
+Matrouh,20,Population,3,"500,000"
+Matrouh,20,Summer Uplift %,4,+20.4%
+Matrouh,20,YoY Growth %,5,+7.5%
+Matrouh,20,Per Capita (kWh/yr),6,"6,487"
+Qena,21,Total (GWh),1,"9,638.8"
+Qena,21,Share %,2,2.2%
+Qena,21,Population,3,"3,600,000"
+Qena,21,Summer Uplift %,4,+26.9%
+Qena,21,YoY Growth %,5,+5.5%
+Qena,21,Per Capita (kWh/yr),6,892
+Red Sea,22,Total (GWh),1,"9,625.8"
+Red Sea,22,Share %,2,2.2%
+Red Sea,22,Population,3,"400,000"
+Red Sea,22,Summer Uplift %,4,+25.8%
+Red Sea,22,YoY Growth %,5,+4.4%
+Red Sea,22,Per Capita (kWh/yr),6,"8,021"
+Aswan,23,Total (GWh),1,"9,102.6"
+Aswan,23,Share %,2,2.1%
+Aswan,23,Population,3,"1,600,000"
+Aswan,23,Summer Uplift %,4,+29.9%
+Aswan,23,YoY Growth %,5,+5.5%
+Aswan,23,Per Capita (kWh/yr),6,"1,896"
+South Sinai,24,Total (GWh),1,"8,311.4"
+South Sinai,24,Share %,2,1.9%
+South Sinai,24,Population,3,"100,000"
+South Sinai,24,Summer Uplift %,4,+27.5%
+South Sinai,24,YoY Growth %,5,+4.4%
+South Sinai,24,Per Capita (kWh/yr),6,"27,705"
+Luxor,25,Total (GWh),1,"7,961.4"
+Luxor,25,Share %,2,1.8%
+Luxor,25,Population,3,"1,400,000"
+Luxor,25,Summer Uplift %,4,+31.2%
+Luxor,25,YoY Growth %,5,+5.5%
+Luxor,25,Per Capita (kWh/yr),6,"1,896"
+North Sinai,26,Total (GWh),1,"7,747.2"
+North Sinai,26,Share %,2,1.8%
+North Sinai,26,Population,3,"500,000"
+North Sinai,26,Summer Uplift %,4,+25.7%
+North Sinai,26,YoY Growth %,5,+4.4%
+North Sinai,26,Per Capita (kWh/yr),6,"5,165"
+New Valley,27,Total (GWh),1,"6,052.8"
+New Valley,27,Share %,2,1.4%
+New Valley,27,Population,3,"300,000"
+New Valley,27,Summer Uplift %,4,+30.4%
+New Valley,27,YoY Growth %,5,+5.1%
+New Valley,27,Per Capita (kWh/yr),6,"6,725"

@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1526" height="106" viewBox="0 0 1526 106">
+  <defs>
+    <linearGradient id="hdrBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#070B12"/>
+      <stop offset="44%" stop-color="#0B101C"/>
+      <stop offset="68%" stop-color="#22100A"/>
+      <stop offset="84%" stop-color="#58210C"/>
+      <stop offset="100%" stop-color="#1E0E09"/>
+    </linearGradient>
+    <radialGradient id="sunsetGlow" cx="81%" cy="55%" r="26%">
+      <stop offset="0%" stop-color="#FF6B2B" stop-opacity="0.72"/>
+      <stop offset="45%" stop-color="#C2410C" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#0B0F17" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bottomRule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C35C2D"/>
+      <stop offset="18%" stop-color="#FF6B2B" stop-opacity="0.8"/>
+      <stop offset="65%" stop-color="#FF6B2B" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="vDiv" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FF6B2B" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#FF6B2B" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#FF6B2B" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1526" height="106" fill="url(#hdrBg)"/>
+  <rect x="0" y="0" width="1526" height="106" fill="url(#sunsetGlow)"/>
+
+  <!-- Right Side Power Transmission Tower Silhouettes & Grid Lines -->
+  <g opacity="0.78" stroke="#180A05" fill="none">
+    <path d="M 966,26 Q 1096,50 1226,28 Q 1356,52 1496,34" stroke="#3B1609" stroke-width="1.4"/>
+    <path d="M 966,44 Q 1096,68 1226,46 Q 1356,70 1496,50" stroke="#3B1609" stroke-width="1.4"/>
+    <path d="M 966,62 Q 1096,82 1226,64 Q 1356,82 1496,66" stroke="#2D1107" stroke-width="1.1"/>
+  </g>
+  <g transform="translate(1141, 6)" stroke="#160904" stroke-width="2.2" fill="none">
+    <line x1="0" y1="6" x2="-22" y2="98"/>
+    <line x1="0" y1="6" x2="22" y2="98"/>
+    <line x1="-34" y1="26" x2="34" y2="26" stroke-width="2.6"/>
+    <line x1="-42" y1="46" x2="42" y2="46" stroke-width="2.6"/>
+    <line x1="-30" y1="66" x2="30" y2="66" stroke-width="2"/>
+    <line x1="-12" y1="46" x2="15" y2="66" stroke-width="1.5"/>
+    <line x1="12" y1="46" x2="-15" y2="66" stroke-width="1.5"/>
+    <line x1="-16" y1="66" x2="18" y2="88" stroke-width="1.5"/>
+    <line x1="16" y1="66" x2="-18" y2="88" stroke-width="1.5"/>
+    <line x1="-10" y1="26" x2="11" y2="46" stroke-width="1.4"/>
+    <line x1="10" y1="26" x2="-11" y2="46" stroke-width="1.4"/>
+  </g>
+  <g transform="translate(1306, 16)" stroke="#1B0C06" stroke-width="1.8" fill="none" opacity="0.85">
+    <line x1="0" y1="6" x2="-16" y2="86"/>
+    <line x1="0" y1="6" x2="16" y2="86"/>
+    <line x1="-26" y1="24" x2="26" y2="24" stroke-width="2.2"/>
+    <line x1="-32" y1="42" x2="32" y2="42" stroke-width="2.2"/>
+    <line x1="-11" y1="42" x2="12" y2="66" stroke-width="1.4"/>
+    <line x1="11" y1="42" x2="-12" y2="66" stroke-width="1.4"/>
+  </g>
+  <g transform="translate(1041, 26)" stroke="#240F07" stroke-width="1.5" fill="none" opacity="0.65">
+    <line x1="0" y1="4" x2="-12" y2="76"/>
+    <line x1="0" y1="4" x2="12" y2="76"/>
+    <line x1="-20" y1="20" x2="20" y2="20" stroke-width="1.8"/>
+    <line x1="-24" y1="34" x2="24" y2="34" stroke-width="1.8"/>
+  </g>
+  <g transform="translate(1386, 12)" opacity="0.54">
+    <path d="M 12,10 L 76,12 L 88,26 L 104,70 L 94,82 L 14,82 L 12,10 Z" fill="none" stroke="#FF8A4C" stroke-width="1.4"/>
+    <path d="M 64,12 L 70,34 L 66,58 L 74,82" fill="none" stroke="#FFB07C" stroke-width="1.6"/>
+    <circle cx="66" cy="24" r="3.5" fill="#FF6B2B"/>
+    <circle cx="68" cy="44" r="2.4" fill="#FBBF24"/>
+    <circle cx="72" cy="66" r="2.4" fill="#FF6B2B"/>
+  </g>
+
+  <!-- Left Vertical Divider (separating EEHC logo from EGYPT ENERGY) -->
+  <rect x="8" y="16" width="2" height="74" fill="url(#vDiv)"/>
+
+  <!-- CENTER: EGYPT ENERGY INTELLIGENCE & FORECASTING -->
+  <text x="46" y="46" font-family="Segoe UI, Arial, sans-serif" font-size="35" font-weight="800" letter-spacing="2.2">
+    <tspan fill="#F8FAFC">EGYPT </tspan>
+    <tspan fill="#FF6B2B">ENERGY</tspan>
+  </text>
+  <text x="48" y="69" fill="#E2E8F0" font-family="Segoe UI Semibold, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="2.6">INTELLIGENCE &amp; FORECASTING</text>
+  <text x="48" y="90" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="500" letter-spacing="2.4">SMART DATA  •  BETTER DECISIONS  •  A SUSTAINABLE ENERGY FUTURE</text>
+
+  <!-- Right Vertical Divider -->
+  <rect x="761" y="16" width="2" height="74" fill="url(#vDiv)"/>
+
+  <!-- RIGHT: MCIT Bilingual Branding -->
+  <text x="786" y="44" fill="#F8FAFC" font-family="Segoe UI, Tahoma, Arial, sans-serif" font-size="19" font-weight="700">وزارة الاتصالات وتكنولوجيا المعلومات</text>
+  <text x="786" y="67" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="500">Ministry of Communications and Information Technology</text>
+  <text x="786" y="88" fill="#FF9868" font-family="Segoe UI Semibold, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="1.0">NATIONAL GRID ANALYTICS  •  THROUGH 30 JUN 2025</text>
+
+  <rect x="0" y="104" width="1526" height="2" fill="url(#bottomRule)"/>
+</svg>
