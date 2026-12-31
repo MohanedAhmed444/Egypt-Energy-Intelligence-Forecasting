@@ -10,7 +10,7 @@ End-to-end executive energy analytics, national power grid intelligence, and liv
 3. **Egypt Live Energy Map** — Interactive 500 kV / 220 kV transmission corridor flow simulator and governorate supply inspector.
 4. **Live Power Plants & Energy Mix Map** — Dark-neon Egypt power station map (`56 Power Stations`) with 5 custom glowing SVG energy-source icons (`Gas/Thermal`, `Wind`, `Solar`, `Hydro`, `Oil/Mazut`), bidirectional map click-to-select, and Single-Plant Telemetry Dossiers.
 5. **BI Dashboard (Power BI & Tableau)** — Zero-duplication Executive BI Launchpad embedding our live **Tableau Public** (10 pages) and **Power BI Publish-to-Web** (`EEHC STAR1`) reports plus Galaxy Schema summary.
-6. **ML Forecasting Studio (XGBoost)** — Live on-demand hourly demand forecaster (`PanelDetrendedForecaster + XGBoost`, `2.60%` validation MAPE, `R² = 0.99922`) with 95% Split-Conformal Prediction Intervals and What-If scenario stress testing.
+6. **ML Forecasting Studio (XGBoost)** — Live on-demand hourly demand forecaster (`PanelDetrendedForecaster + XGBoost`, `2.60%` validation MAPE, `R² = 0.99922`) with 95% Split-Conformal Prediction Intervals and What-If scenario stress testing. Model selection and validation evidence: `data/Fact_Model_Comparison.csv` compares XGBoost, Random Forest, LightGBM and Seasonal Naive on the FY 2024/25 validation period, and `data/Fact_Forecast_Accuracy.csv` reports accuracy per governorate.
 
 ## Running Locally
 ```bash
