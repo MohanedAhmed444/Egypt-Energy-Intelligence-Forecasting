@@ -29,3 +29,12 @@ streamlit run app.py
 - `data/` — the four dimension tables, the forecast-accuracy and model-comparison tables, the real-data sources workbook, and the two fact files in compressed form: `eehc_hourly_predictions_by_gov_2025_2028.csv.gz` and `EEHC_Fact_Energy.csv.gz` split into three parts (`EEHC_Fact_Energy.csv.gz.part00`–`part02`) because of GitHub's web upload size limit.
 - To rebuild the full fact file: `cat data/EEHC_Fact_Energy.csv.gz.part* > EEHC_Fact_Energy.csv.gz`, then read it directly with pandas: `pd.read_csv("EEHC_Fact_Energy.csv.gz")`. No rows are removed; decompression restores the complete data.
 - Data source: official EEHC monthly reports, disaggregated by the team to hourly and governorate level. The full methodology is documented in `docs/`.
+
+
+## Team
+- **Mustafa Shaban** — Team Leader: Project Planning, Power BI, Data Modeling, DAX, SQL
+- **Mohamed Mahmoud** — Data Modeling & Dashboards: Python, Galaxy Schema, Power BI & Tableau
+- **Mohamed Ahmed** — Dashboards, Data & Web Platform: Power BI, Tableau, Data Cleaning & Integration, SQL, DAX, Website Planning, Design & Development
+- **Beshoy Naseem** — Modeling: Excel & Data Modeling
+- **Mera Mamdouh** — Data Modeling & Base Data Cleaning
+- **Omnia Ashraf** — Data Cleaning: Python
