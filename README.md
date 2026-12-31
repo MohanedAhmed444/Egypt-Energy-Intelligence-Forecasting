@@ -26,5 +26,6 @@ streamlit run app.py
 - `docs/` — the full project deck (PPTX and PDF) and the 108-page documentation PDF.
 - `notebooks/` — the cleaning, exploratory and XGBoost forecasting notebooks.
 - `model/` — the Power BI model (`model.bim`), the modelling guide workbook and the Tableau workbook.
-- `data/` — the four dimension tables, the forecast-accuracy and model-comparison tables, and the real-data sources workbook.
-- The two oversized fact files are **not** in the repository because they exceed GitHub's 100 MB file limit: `Fact_Energy.csv` (249 MB) and `eehc_hourly_predictions_by_gov_2025_2028.csv` (100 MB). Both live in the project's shared Drive folder.
+- `data/` — the four dimension tables, the forecast-accuracy and model-comparison tables, the real-data sources workbook, and the two fact files in compressed form: `eehc_hourly_predictions_by_gov_2025_2028.csv.gz` and `EEHC_Fact_Energy.csv.gz` split into three parts (`EEHC_Fact_Energy.csv.gz.part00`–`part02`) because of GitHub's web upload size limit.
+- To rebuild the full fact file: `cat data/EEHC_Fact_Energy.csv.gz.part* > EEHC_Fact_Energy.csv.gz`, then read it directly with pandas: `pd.read_csv("EEHC_Fact_Energy.csv.gz")`. No rows are removed; decompression restores the complete data.
+- Data source: official EEHC monthly reports, disaggregated by the team to hourly and governorate level. The full methodology is documented in `docs/`.
